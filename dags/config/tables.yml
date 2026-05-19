@@ -1,0 +1,6 @@
+tables:
+  - employees
+  - departments
+  - projects
+  - salaries
+  - locations
